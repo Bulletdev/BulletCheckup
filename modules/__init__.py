@@ -1,0 +1,3 @@
+"""
+BulletCheckup — modules package
+"""

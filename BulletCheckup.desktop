@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=BulletCheckup
+Comment=Diagnóstico e Auto-Reparo de Sistema Linux
+Exec=gnome-terminal -- bash -c "cd /home/bullet/PROJETOS/BulletCheckup && sudo python3 bulletcheckup.py; exec bash"
+Icon=utilities-system-monitor
+Terminal=false
+Categories=System;
